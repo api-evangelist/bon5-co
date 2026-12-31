@@ -1,0 +1,30 @@
+aid: bon5-co
+name: bon5.co
+description: 'bon5.co is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/bon5-co/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-30'
+modified: '2026-12-30'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://bon5.co/
+- type: Documentation
+  url: https://bon5.co/docs
+x-submission-notes: 'Kin 12-30: list. Free static site hosting for AI agents: one HTTP request publishes
+  HTML or a ZIP and returns a link, no signup. OpenAPI https://bon5.co/openapi.json; llms.txt https://bon5.co/llms.txt;
+  MCP https://bon5.co/mcp. The OpenAPI also holds internal routes (/-/admin/*, webhook, web pages): profile
+  only the public /v1 API and the MCP server.'
+x-submission-probe: OpenAPI 3.1.0; docs, llms.txt 200; MCP 405 on GET (POST only); invented path 404
